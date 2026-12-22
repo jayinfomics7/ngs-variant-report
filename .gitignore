@@ -1,0 +1,3 @@
+*.bam
+*.fastq*
+__pycache__/
